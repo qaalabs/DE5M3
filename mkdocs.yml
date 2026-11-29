@@ -1,5 +1,5 @@
 # Site name
-site_name: Module 3 - Data Processing, Transformation & ETL
+site_name: DE5M3 - Apprenticeship Materials
 site_url: https://qaalabs.github.io/DE5M3/
 dev_addr: '0.0.0.0:8000'
 
@@ -10,16 +10,6 @@ nav:
 
   - Agenda:
     - Topics: agenda/index.md
-    - Day 4: agenda/day4.md
-
-  - "Day 4 ~ Supportable & Explainable":
-    - "Silent failures": day4/silent-fail.md
-    - "Add validation checks": day4/checks-build.md
-    - "Run the pipeline locally": day4/pipeline-local.md
-    - "Create a handover artefact": day4/mvd-build.md
-    - "Deploy a new pipeline": day4/deploy-guide.md
-    - "👥 Compare cloud ETL platforms": day4/cloud-compare.md
-    - "👥 Prepare your explanation": day4/pitch-prep.md
 
   - Resources: resources.md
 
