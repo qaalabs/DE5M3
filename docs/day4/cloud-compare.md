@@ -16,6 +16,28 @@ Your group will be assigned **one platform**: AWS, Azure, or Google Cloud.
 
 ---
 
+## HomeSphere at full size
+
+All week you have worked with a 30-row sample, small enough to see every problem by eye. The real feeds are much bigger:
+
+| Source | Volume |
+| --- | --- |
+| Sales Orders | ~6,000 order lines a day - over 30,000 on Black Friday |
+| Customers | ~400,000 registered |
+| IoT events | ~250,000 installed devices, each sending a reading every 5 minutes - 72 million events a day |
+| Customer support | ~1,200 tickets a day |
+
+What the business needs:
+
+- The daily sales dashboard refreshed by 07:00
+- An alert within 5 minutes when a customer's device goes offline
+- 3 years of history kept for trend reporting
+- Customer data stored in the UK
+
+Excel stops at 1,048,576 rows. Sales Orders alone would fill that in about 6 months. The IoT feed fills it in 21 minutes.
+
+---
+
 ## Your task
 
 For your assigned platform, work out:
@@ -27,6 +49,7 @@ For your assigned platform, work out:
 | **Load / store** - where would the finished data land? | |
 | **Orchestrate** - what schedules and monitors the pipeline? | |
 | **Cost model** - roughly how is this priced (per job, per hour, per GB)? | |
+| **Scale** - how would it handle 72 million IoT events a day, and the 5-minute alert? | |
 | **Biggest strength** for a scenario like HomeSphere | |
 | **Biggest limitation or risk** | |
 
